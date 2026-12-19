@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_margin">
+
+        <TextView
+            style="@style/Text.Title"
+            android:text="@string/menu_profile" />
+
+        <TextView
+            style="@style/Text.Subtitle"
+            android:layout_marginTop="@dimen/space_l"
+            android:layout_marginBottom="@dimen/space_s"
+            android:text="@string/profile_account_title" />
+
+        <LinearLayout
+            android:id="@+id/layoutAccount"
+            style="@style/Card"
+            android:paddingTop="@dimen/space_s"
+            android:paddingBottom="@dimen/space_s" />
+
+        <TextView
+            style="@style/Text.Subtitle"
+            android:layout_marginTop="@dimen/space_l"
+            android:layout_marginBottom="@dimen/space_s"
+            android:text="@string/profile_access_title" />
+
+        <LinearLayout
+            android:id="@+id/layoutAccess"
+            style="@style/Card"
+            android:paddingTop="@dimen/space_s"
+            android:paddingBottom="@dimen/space_s" />
+
+        <TextView
+            style="@style/Text.Subtitle"
+            android:layout_marginTop="@dimen/space_l"
+            android:text="@string/profile_app_title" />
+
+        <TextView
+            style="@style/Text.Body"
+            android:layout_marginTop="@dimen/space_s"
+            android:text="@string/profile_app_version"
+            android:textColor="@color/text_primary" />
+
+        <TextView
+            style="@style/Text.Body"
+            android:layout_marginTop="@dimen/space_xs"
+            android:text="@string/profile_app_body" />
+    </LinearLayout>
+</ScrollView>

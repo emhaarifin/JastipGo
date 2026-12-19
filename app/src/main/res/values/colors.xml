@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#0E5A52</color>
+    <color name="kraft">#A8550F</color>
+    <color name="paper">#F7F4EE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1D2321</color>
+    <color name="text_secondary">#5B635F</color>
+    <color name="line">#E2DCD1</color>
+    <color name="error">#B3261E</color>
+
+    <color name="chip_wait_bg">#ECE8E1</color>
+    <color name="chip_wait_fg">#4A4F4C</color>
+    <color name="chip_bought_bg">#F6E5CC</color>
+    <color name="chip_bought_fg">#8A4A0B</color>
+    <color name="chip_sent_bg">#D7ECE8</color>
+    <color name="chip_sent_fg">#0E5A52</color>
+    <color name="chip_done_bg">#0E5A52</color>
+    <color name="chip_done_fg">#FFFFFF</color>
+</resources>

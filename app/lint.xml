@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- Soal UTS nomor 1 meminta SplashActivity tersendiri. -->
+    <issue id="CustomSplashScreen" severity="ignore" />
+    <!-- Aplikasi hanya berbahasa Indonesia; teks digabung dengan + seperti contoh di slide. -->
+    <issue id="SetTextI18n" severity="ignore" />
+    <!-- Pola RecyclerView dari slide Pertemuan 5 memakai notifyDataSetChanged(). -->
+    <issue id="NotifyDataSetChanged" severity="ignore" />
+    <!-- Versi Gradle disamakan dengan proyek OliTrack agar memakai cache yang sudah ada. -->
+    <issue id="AndroidGradlePluginVersion" severity="ignore" />
+</lint>

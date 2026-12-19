@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Card"
+    android:layout_marginBottom="@dimen/space_m">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/textItemName"
+            style="@style/Text.Subtitle"
+            android:layout_width="0dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/textOrderStatus"
+            style="@style/Chip"
+            android:layout_marginStart="@dimen/space_s" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textBuyerName"
+        style="@style/Text.Body"
+        android:layout_marginTop="@dimen/space_xs" />
+
+    <View
+        style="@style/ReceiptLine"
+        android:layout_marginTop="@dimen/space_s"
+        android:layout_marginBottom="@dimen/space_s" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/label_price_row"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_body" />
+
+        <TextView
+            android:id="@+id/textPrice"
+            style="@style/Text.Price" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutActions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_s"
+        android:layout_marginBottom="-8dp"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonDelete"
+            style="@style/Button.Text"
+            android:text="@string/btn_delete"
+            android:textColor="@color/error" />
+
+        <Button
+            android:id="@+id/buttonNextStatus"
+            style="@style/Button.Text"
+            android:layout_marginStart="@dimen/space_s" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_margin">
+
+        <TextView
+            style="@style/Text.Title"
+            android:text="@string/orders_title" />
+
+        <TextView
+            android:id="@+id/textOrderCount"
+            style="@style/Text.Body"
+            android:layout_marginTop="@dimen/space_xs" />
+
+        <Button
+            android:id="@+id/buttonOpenForm"
+            style="@style/Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_marginTop="@dimen/space_l"
+            android:text="@string/btn_open_form"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/formOrder"
+            style="@style/Card"
+            android:layout_marginTop="@dimen/space_l"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/Text.Subtitle"
+                android:layout_marginBottom="@dimen/space_m"
+                android:text="@string/orders_form_title" />
+
+            <TextView
+                style="@style/Text.Label"
+                android:labelFor="@id/editItemName"
+                android:text="@string/label_item_name" />
+
+            <EditText
+                android:id="@+id/editItemName"
+                style="@style/Field"
+                android:importantForAutofill="no"
+                android:inputType="textCapSentences"
+                android:maxLines="1" />
+
+            <TextView
+                style="@style/Text.Label"
+                android:labelFor="@id/editBuyerName"
+                android:text="@string/label_buyer_name" />
+
+            <EditText
+                android:id="@+id/editBuyerName"
+                style="@style/Field"
+                android:importantForAutofill="no"
+                android:inputType="textPersonName|textCapWords"
+                android:maxLines="1" />
+
+            <TextView
+                style="@style/Text.Label"
+                android:labelFor="@id/editPrice"
+                android:text="@string/label_price" />
+
+            <EditText
+                android:id="@+id/editPrice"
+                style="@style/Field"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:maxLength="9"
+                android:maxLines="1" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/buttonSaveOrder"
+                    style="@style/Button.Primary"
+                    android:layout_width="0dp"
+                    android:layout_weight="2"
+                    android:text="@string/btn_save_order" />
+
+                <Button
+                    android:id="@+id/buttonCancelForm"
+                    style="@style/Button.Secondary"
+                    android:layout_width="0dp"
+                    android:layout_marginStart="@dimen/space_s"
+                    android:layout_weight="1"
+                    android:text="@string/btn_cancel" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textUserNote"
+            style="@style/Text.Body"
+            android:layout_marginTop="@dimen/space_m"
+            android:text="@string/orders_user_note"
+            android:visibility="gone" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerOrders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_l"
+            android:nestedScrollingEnabled="false" />
+
+        <TextView
+            android:id="@+id/textEmpty"
+            style="@style/Text.Body"
+            android:layout_marginTop="@dimen/space_l"
+            android:gravity="center"
+            android:visibility="gone" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

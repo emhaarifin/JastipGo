@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JastipGo</string>
+    <string name="brand_jastip">Jastip</string>
+    <string name="brand_go">Go</string>
+    <string name="tagline">Kamu titip, kami belikan dan antar.</string>
+
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="label_status">Masuk sebagai</string>
+    <string name="label_status_short">Status</string>
+    <string name="label_status_register">Daftar sebagai</string>
+    <string name="btn_reset">Reset</string>
+
+    <string name="login_title">Masuk</string>
+    <string name="login_subtitle">Pantau titipan belanja dan statusnya dalam satu daftar.</string>
+    <string name="btn_login">Masuk</string>
+    <string name="login_no_account">Belum punya akun?</string>
+    <string name="link_register">Daftar</string>
+    <string name="error_username_empty">Username wajib diisi</string>
+    <string name="error_password_empty">Password wajib diisi</string>
+    <string name="error_login_failed">Username, password, atau status tidak cocok.</string>
+
+    <string name="register_title">Buat akun</string>
+    <string name="register_subtitle">Isi data di bawah untuk mendaftar ke JastipGo.</string>
+    <string name="btn_register">Daftar</string>
+    <string name="register_has_account">Sudah punya akun?</string>
+    <string name="link_login">Masuk</string>
+    <string name="register_closed">Pendaftaran akun belum dibuka.</string>
+
+    <string name="status_wait">Menunggu</string>
+    <string name="status_bought">Dibeli</string>
+    <string name="status_sent">Dikirim</string>
+    <string name="status_done">Selesai</string>
+
+    <string name="btn_logout">Keluar</string>
+    <string name="menu_home">Beranda</string>
+    <string name="menu_orders">Pesanan</string>
+    <string name="menu_profile">Profil</string>
+
+    <string name="home_service_title">Tentang layanan</string>
+    <string name="home_service_body">Pelanggan menitipkan barang yang ingin dibeli. Admin membelikannya di toko, mencatat harganya, lalu mengantar barang ke pemesan.</string>
+    <string name="home_active_label">Titipan belum selesai</string>
+    <string name="home_total_label">Nilai semua titipan</string>
+    <string name="home_access_title">Akses kamu</string>
+    <string name="home_access_admin">Sebagai Admin, kamu bisa mencatat titipan baru, mengubah status, dan menghapus titipan di menu Pesanan.</string>
+    <string name="home_access_user">Sebagai User, kamu bisa melihat daftar titipan dan statusnya. Perubahan data dilakukan oleh Admin.</string>
+
+    <string name="orders_title">Pesanan</string>
+    <string name="orders_form_title">Catat titipan baru</string>
+    <string name="label_item_name">Nama barang</string>
+    <string name="label_buyer_name">Nama pemesan</string>
+    <string name="label_price">Harga barang (Rp)</string>
+    <string name="btn_open_form">Catat titipan baru</string>
+    <string name="btn_save_order">Simpan titipan</string>
+    <string name="error_field_empty">Wajib diisi</string>
+    <string name="error_price_invalid">Isi harga dengan angka lebih dari 0</string>
+    <string name="orders_user_note">Kamu masuk sebagai User, jadi daftar ini hanya bisa dilihat. Hubungi Admin untuk mengubah titipan.</string>
+    <string name="orders_empty_admin">Belum ada titipan. Ketuk Catat titipan baru untuk mencatat titipan pertama.</string>
+    <string name="orders_empty_user">Belum ada titipan. Titipan akan muncul di sini setelah Admin mencatatnya.</string>
+    <string name="orders_saved">Titipan disimpan</string>
+    <string name="orders_admin_only">Hanya Admin yang dapat mengubah data titipan.</string>
+    <string name="label_buyer_prefix">"Pemesan: "</string>
+    <string name="label_price_row">Harga</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="dialog_delete_title">Hapus titipan?</string>
+
+    <string name="profile_account_title">Akun</string>
+    <string name="profile_access_title">Hak akses</string>
+    <string name="access_view">Melihat daftar titipan</string>
+    <string name="access_add">Mencatat titipan baru</string>
+    <string name="access_status">Mengubah status titipan</string>
+    <string name="access_delete">Menghapus titipan</string>
+    <string name="access_yes">Ya</string>
+    <string name="access_no">Tidak</string>
+    <string name="profile_app_title">Tentang aplikasi</string>
+    <string name="profile_app_version">JastipGo versi 1.0</string>
+    <string name="profile_app_body">Aplikasi pencatat jasa titip belanja.</string>
+</resources>

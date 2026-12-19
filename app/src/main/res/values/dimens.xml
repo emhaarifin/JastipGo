@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_s">8dp</dimen>
+    <dimen name="space_m">16dp</dimen>
+    <dimen name="space_l">24dp</dimen>
+    <dimen name="space_xl">32dp</dimen>
+    <dimen name="screen_margin">20dp</dimen>
+
+    <dimen name="radius_card">12dp</dimen>
+    <dimen name="radius_field">10dp</dimen>
+    <dimen name="radius_chip">6dp</dimen>
+    <dimen name="field_height">52dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="avatar_size">48dp</dimen>
+
+    <dimen name="text_display">32sp</dimen>
+    <dimen name="text_title">22sp</dimen>
+    <dimen name="text_subtitle">16sp</dimen>
+    <dimen name="text_body">15sp</dimen>
+    <dimen name="text_label">13sp</dimen>
+    <dimen name="text_chip">12sp</dimen>
+</resources>
